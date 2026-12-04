@@ -47,7 +47,8 @@ Interpret the simulation output.
 
 ---
 ## Python Code 
-```
+
+```py
 
 import numpy as np
 import matplotlib.pyplot as plt
